@@ -1,6 +1,9 @@
+## Achtergrondinformatie
+Gisteren zijn we voor het eerst langs geweest bij SPATwater in Noord. Hier hebben we kennis mogen maken met drie van de vier werknemers van SPATwater. Namelijk Mees, Mees en Jesse. SPatwater is ontstaan toen Mees en Jesse van de master hydrologie afstudeerden. Ze zijn toen begonnen met het opzetten van het bedrijf. Het bedrijf houdt zich voornamelijk bezig met klimaatadaptatie. Dit is een cruciaal onderwerp gezien de toename van hevige regenbuien en periodes van droogte. Normaal gesproken geeft het bedrijf adviezen op het gebied van water aan gemeenten door het land heen maar nu hebben ze een nieuw project. Hiervoor zijn wij ingeschakeld.
 
-# Achtergrond:
-Gisteren hebben we een boeiende discussie gevoerd over klimaatadaptatie - ons aanpassingsvermogen aan klimaatveranderingen. Dit is een cruciaal onderwerp, gezien de toename van hevige regenbuien en periodes van droogte. Onze expertise op dit gebied wordt ondersteund door een sterke achtergrond in aardwetenschappen en een master in hydrologie.
+## Aanleiding
+Omdat het klimaat zo aan het veranderen is en er tegenwoordig steeds hevigere regenbuien zijn en periodes van droogtes. Wil onze opdrachtgever regentonnen meer gaan inschakelen. Dit als functie om meer regenwater 
+
 
 # Projectdoel:
 We werken aan het ontwikkelen van een tool, de Perceelwijzer, die gebruikers helpt bij het beheren van regenwater opslag, met name voor diegenen die regentonnen gebruiken. Het idee is om de gebruikers een melding te sturen om hun regenton te legen vóór een verwachte regenbui, zodat er maximaal water kan worden opgevangen en minder water wordt verspild.
