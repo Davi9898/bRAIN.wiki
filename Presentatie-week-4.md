@@ -1,0 +1,1 @@
+Tijdens onze presentatie van week 4 hebben we te horen gekregen dat we op de core functionaliteit moeten focussen.
