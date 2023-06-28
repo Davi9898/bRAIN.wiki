@@ -15,7 +15,7 @@ Omdat het klimaat zo aan het veranderen is en er tegenwoordig steeds hevigere re
 SPATwater heeft ons gevraagd een applicatie te ontwikkelen waarbij bewoners een regenton kunnen instellen en met deze applicatie kunnen zien hoeveel regenwater zij hebben opgevangen in de regenton. Hiermee krijgen de bewoners hulp bij het beheren van de opslag van het regenwater. Er zal een melding worden verstuurd wanneer de regenton geleegd moet worden zodat er maximaal water kan worden opgevangen en minder water wordt verspild.
 
 ## Doelstelling
-De doelstelling van het bedrijf is simpel gezegd het voorkomen van waterverspilling doormiddel van het gebruik van regentonnen
+De doelstelling van het bedrijf is simpel gezegd het voorkomen van waterverspilling doormiddel van het gebruik van regentonnen.
 
 ## Oplevering
 De applicatie zal de weersvoorspellingen van het KNMI integreren om te kunnen anticiperen op komende regenbuien. Gebruiksvriendelijkheid is hierbij cruciaal; we willen dat de tool makkelijk te gebruiken en visueel aantrekkelijk is. Het prototype moet indrukwekkend zijn - we willen de bewoners omverblazen met ons idee. De app moet tijdig meldingen sturen wanneer de regenton vol dreigt te raken. Ook moet de gemeente Amsterdam
