@@ -1,6 +1,9 @@
 ## Contactgegevens
-SPATwater
-Timo
+Timo van den Berg [t.vdberg@spatwater.nl](mailto:t.vdberg@spatwater.nl)
+
+Mees van Milligen de Wit [m.vmilligen@spatwater.nl](mailto:m.vmilligen@spatwater.nl)
+
+Jesse Schoenmakers [j.schoenmakers@spatwater.nl](mailto:j.schoenmakers@spatwater.nl)
 
 ## Achtergrondinformatie
 30 Mei zijn we voor het eerst langs geweest bij SPATwater in Noord. Hier hebben we kennis mogen maken met drie van de vier werknemers van SPATwater, namelijk Mees, Mees en Jesse. SPATwater is ontstaan toen Mees en Jesse afstudeerden van de master hydrologie. Ze zijn toen begonnen met het opzetten van het bedrijf. Het bedrijf houdt zich voornamelijk bezig met klimaatadaptatie, een cruciaal onderwerp gezien de toename van hevige regenbuien en periodes van droogte. Normaal gesproken geeft het bedrijf adviezen op het gebied van water aan gemeenten door het hele land, maar nu hebben ze een nieuw project. Hiervoor zijn wij ingeschakeld.
