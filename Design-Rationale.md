@@ -21,3 +21,6 @@ We hebben eerst het onboarding proces geschetst op Figma. Dit is hoe het eruit k
 ![onboarding-6](https://github.com/Davi9898/RainTon/assets/94917751/000a58e6-6526-4f60-991e-fe6831a4f5ed)
 
 Daarna zijn we de onboarding gaan bouwen in code. Hiervoor hebben we HTML, CSS en JavaScript gebruikt. 
+
+## Regen animatie
+We wilden ook nog een regen animatie toevoegen aan onze app. Dit hebben we gedaan voornamelijk om de app aangenamer te maken voor de gebruiker.
