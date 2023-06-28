@@ -20,4 +20,4 @@ We hebben eerst het onboarding proces geschetst op Figma. Dit is hoe het eruit k
 ![onboarding-5](https://github.com/Davi9898/RainTon/assets/94917751/f6a9d3ee-4da2-417f-85fe-a73f5c0589da)
 ![onboarding-6](https://github.com/Davi9898/RainTon/assets/94917751/000a58e6-6526-4f60-991e-fe6831a4f5ed)
 
-Daarna zijn we de onboarding gaan bouwen in code:
+Daarna zijn we de onboarding gaan bouwen in code. Hiervoor hebben we HTML, CSS en JavaScript gebruikt. 
