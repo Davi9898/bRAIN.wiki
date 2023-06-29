@@ -27,3 +27,5 @@
 ## Could have
 
 - [ ] ViewTransitionsAPI
+- [ ] MagicLinks inloggen
+
