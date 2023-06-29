@@ -72,6 +72,26 @@ export { UserInfo };
 ```
 Hier leggen we de MongoDB connectie doormiddel van Mongoose en definiëren we een UserInfo collection. De MONGO_URI halen we uit ons .env bestand voor de veiligheid van onze connectie.
 
+#### UpdateWeatherData
+```js
+async function updateWeatherData() {
+  try {
+    const userInfo = await UserInfo.findOne().sort("-_id").exec();
+    const data = await getWeatherData(
+      52.37,
+      4.89,
+      "precipitation_sum",
+      "Europe/Berlin"
+    );
+    await collectAndStoreRainData(data, userInfo);
+    await calculateAndStoreStatistics(data, userInfo);
+  } catch (error) {
+    console.error(`Error: ${error}`);
+  }
+}
+```
+Deze functie haalt de meest recente gebruikersinformatie op uit de database. Vervolgens de actuele weergegevens. Met deze informatie wordt vervolgens gebruikt om te berekenen hoeveel regen er op het dakoppervlak vaslt en om de statistieken te genereren. Dit wordt dan getriggered door een cron-job.
+
 #### CollectAndStoreRainData.js
 ```js
 export const collectAndStoreRainData = async (data, userInfo) => {
@@ -365,7 +385,7 @@ cron.schedule("* * * * *", () => {
 });
 ```
 
-Een cron-job om nu per minuut een fetch uit te voeren zodat we de 
+Een cron-job om nu per minuut de updateWeatherData functie uit te voeren. In het echte ontwerp zou dit eens per 24uur gebeuren.
 
 
 
