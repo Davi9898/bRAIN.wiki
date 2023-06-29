@@ -21,9 +21,9 @@
 - [x] Regen animatie
 - [x] Leeg animatie
 - [x] Dialog animatie
-- [] Meerdere regentonnen
-- [] Mogelijkheid om te kiezen hoe groot je ton is.
+- [ ] Meerdere regentonnen
+- [ ] Mogelijkheid om te kiezen hoe groot je ton is.
 
 ## Could have
 
-- [] ViewTransitionsAPI
+- [ ] ViewTransitionsAPI
